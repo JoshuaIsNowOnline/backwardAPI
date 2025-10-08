@@ -1,0 +1,6 @@
+@水果練習_HostAddress = http://localhost:5134
+
+GET {{水果練習_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
